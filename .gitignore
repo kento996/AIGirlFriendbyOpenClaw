@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+wheels/
+
+# 环境配置（含真实密钥）
+**/.env
+!**/.env.example
+
+# 运行时数据
+src/FindMe/last_ping.json
+
+# PersonalityAnalysis 产物（output 目录下的实际文件，保留 .gitkeep）
+src/PersonalityAnalysis/output/*
+!src/PersonalityAnalysis/output/.gitkeep
+
+# 原始聊天数据
+src/PersonalityAnalysis/data.json
+
+# OpenClaw 本地数据
+.openclaw/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
